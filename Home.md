@@ -27,7 +27,7 @@
 pip3 install pygame
 python3 Tetris.py
 ```    
-**Windows, Linux**  
+**Windows/ Linux**  
 ```
 pip install pygame
 python Tetris.py
