@@ -22,12 +22,12 @@
 
 ## 실행 방법  
 
-**mac or linux**
+**MacOS**
 ```
 pip3 install pygame
 python3 Tetris.py
 ```    
-**windows**  
+**Windows, Linux**  
 ```
 pip install pygame
 python Tetris.py
